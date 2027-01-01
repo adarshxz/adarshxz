@@ -53,8 +53,6 @@ I build tools that help people make decisions, from comparing repair quotes to f
 
 </div>
 
-<sub>The contribution graph includes empty commits added later for July 26–October 15, 2026 and January 1, 2027.</sub>
-
 ## Let's build something
 
 I’m open to collaborating on document processing, machine learning and full-stack applications. [Email me](mailto:adarshsingh.code@gmail.com) or [explore my portfolio](https://adarshxz.vercel.app/).

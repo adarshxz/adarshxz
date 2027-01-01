@@ -1,15 +1,10 @@
 <div align="center">
 
-<!-- Animated banner -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7AA2F7&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Adarsh+Singh+%F0%9F%91%8B;AI%2FML+Developer;Full-Stack+Developer+%7C+Python+Developer;Building+AI-powered+applications" alt="Typing SVG" />
+# Adarsh Singh
 
-<p><em><strong>Artificial Intelligence and Data Science student passionate about AI, Machine Learning, and emerging technologies. Focused on building innovative projects, solving real-world problems, and transforming ideas into practical, technology-driven solutions.</strong></em></p>
+**AI & Data Science student · Full-stack developer · Indore, India**
 
-<p>
-  <img src="https://img.shields.io/badge/Full--Stack%20Developer-9D7CD8?style=for-the-badge&logo=react&logoColor=white" alt="Full-Stack Developer" />
-  <img src="https://img.shields.io/badge/AI%2FML%20Developer-FF9E64?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI/ML Developer" />
-  <img src="https://img.shields.io/badge/Python%20Developer-2AC3DE?style=for-the-badge&logo=python&logoColor=white" alt="Python Developer" />
-</p>
+I build tools that help people make decisions, from comparing repair quotes to finding a way to ship an order in one package.
 
 <p>
   <a href="https://github.com/adarshxz"><img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -23,130 +18,43 @@
 
 </div>
 
----
+## Featured projects
 
-### 👨‍💻 About Me
+| Project | What you can do |
+| --- | --- |
+| [FixoWise](https://github.com/adarshxz/FixoWise) | Compare itemized repair quotes, check repair costs against replacement prices and track a device through service. |
+| [Cartwise](https://github.com/adarshxz/Cartwise) | Simulate a festive sale and see how warehouse stock and transit times affect whether an order ships together. |
+| [ScoutAI](https://github.com/adarshxz/ScoutAI) | Compare a résumé and GitHub portfolio with job requirements and get feedback on skills to develop. |
+| [DocAI](https://github.com/adarshxz/docai-invoice-extractor) | Extract invoice fields from scans using image preprocessing and LayoutLMv3. |
+| [AttendX](https://github.com/adarshxz/AttendX) | Track attendance, leave and overtime in a monthly calendar backed by Supabase. |
+| [HealthBuddy](https://github.com/adarshxz/healthbuddY) | Find nearby care facilities, set medication reminders and share updates with caregivers. |
 
-- **B.Tech AI & Data Science** | Indore
-- Building **AI-powered applications and full-stack projects**
-- Open to collaborating on **AI/ML and full-stack projects**
-- Website: https://adarshxz.vercel.app/
-- Reach me at **[adarshsingh.code@gmail.com](mailto:adarshsingh.code@gmail.com)**
+## Tools I use
 
----
+- **Languages** · Python, TypeScript, JavaScript, C++
+- **Machine learning** · NumPy, pandas, scikit-learn, TensorFlow, OpenCV
+- **Web development** · React, Next.js, Tailwind CSS, FastAPI
+- **Data and deployment** · PostgreSQL, MongoDB, Supabase, Git, GitHub, Vercel
 
-### 🛠️ Skills and Tools
-
-#### Machine Learning & AI
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge&logo=googlegemini&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-
-#### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330)
-
-#### Web Development
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=20232A)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-#### Backend & Databases
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-#### Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔎 <a href="https://github.com/adarshxz/ScoutAI">ScoutAI</a></h3>
-      <p>An AI-powered career intelligence and resume analysis platform. It parses resumes, analyzes GitHub portfolios, matches jobs, and provides interactive AI career coaching.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-1A1B27?style=flat-square&logo=fastapi&logoColor=9ECE6A" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/React-1A1B27?style=flat-square&logo=react&logoColor=7DCFFF" alt="React" />
-        <img src="https://img.shields.io/badge/Gemini-1A1B27?style=flat-square&logo=googlegemini&logoColor=7AA2F7" alt="Gemini" />
-        <img src="https://img.shields.io/badge/Supabase-1A1B27?style=flat-square&logo=supabase&logoColor=9ECE6A" alt="Supabase" />
-      </p>
-      <a href="https://github.com/adarshxz/ScoutAI"><img src="https://img.shields.io/badge/View%20Repository-7AA2F7?style=for-the-badge&logo=github&logoColor=1A1B27" alt="View ScoutAI repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💙 <a href="https://github.com/adarshxz/healthbuddY">HealthBuddy</a></h3>
-      <p>An AI-powered healthcare assistant with multilingual symptom triage, facility discovery, caregiver dashboards, medicine adherence tracking, AI-driven insights, and emergency alerts.</p>
-      <p>
-        <img src="https://img.shields.io/badge/AI%20Healthcare-1A1B27?style=flat-square&logo=health&logoColor=F7768E" alt="AI Healthcare" />
-        <img src="https://img.shields.io/badge/Multilingual-1A1B27?style=flat-square&logo=googletranslate&logoColor=7AA2F7" alt="Multilingual" />
-        <img src="https://img.shields.io/badge/Health%20Tracking-1A1B27?style=flat-square&logo=heart&logoColor=F7768E" alt="Health tracking" />
-      </p>
-      <a href="https://github.com/adarshxz/healthbuddY"><img src="https://img.shields.io/badge/View%20Repository-7AA2F7?style=for-the-badge&logo=github&logoColor=1A1B27" alt="View HealthBuddy repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📅 <a href="https://github.com/adarshxz/AttendX">AttendX</a></h3>
-      <p>A premium attendance planner featuring secure MongoDB authentication, an interactive calendar, automated overtime calculations, and a statistics dashboard.</p>
-      <p>
-        <img src="https://img.shields.io/badge/MongoDB-1A1B27?style=flat-square&logo=mongodb&logoColor=9ECE6A" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Calendar%20UI-1A1B27?style=flat-square&logo=googlecalendar&logoColor=7AA2F7" alt="Calendar UI" />
-        <img src="https://img.shields.io/badge/Analytics-1A1B27?style=flat-square&logo=googleanalytics&logoColor=FF9E64" alt="Analytics" />
-      </p>
-      <a href="https://github.com/adarshxz/AttendX"><img src="https://img.shields.io/badge/View%20Repository-7AA2F7?style=for-the-badge&logo=github&logoColor=1A1B27" alt="View AttendX repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤝 Let's Collaborate</h3>
-      <p>I'm open to collaborating on AI/ML projects, Generative AI applications, and full-stack products that solve real-world problems.</p>
-      <a href="mailto:adarshsingh.code@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20Touch-9D7CD8?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" /></a>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📊 GitHub Stats & Contributions
+## GitHub activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-eight-puce.vercel.app/api?username=adarshxz&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Adarsh's GitHub stats" />
-<img height="170" src="https://github-readme-stats-eight-puce.vercel.app/api/top-langs/?username=adarshxz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats-eight-puce.vercel.app/api?username=adarshxz&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&v=20270102" alt="Adarsh's GitHub stats" />
+<img height="170" src="https://github-readme-stats-eight-puce.vercel.app/api/top-langs/?username=adarshxz&layout=compact&theme=tokyonight&hide_border=true&v=20270102" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=adarshxz&theme=tokyonight&hide_border=true&v=20270101" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=adarshxz&theme=tokyonight&hide_border=true&v=20270102" alt="GitHub contribution streak" />
 
-<!-- Contribution snake is generated by the GitHub Actions workflow in .github/workflows/snake.yml -->
-<!-- To generate it: go to Actions tab > "Generate contribution snake" > Run workflow -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarshxz/adarshxz/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adarshxz/adarshxz/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/adarshxz/adarshxz/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarshxz/adarshxz/output/github-contribution-grid-snake-dark.svg?v=20270102" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adarshxz/adarshxz/output/github-contribution-grid-snake.svg?v=20270102" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/adarshxz/adarshxz/output/github-contribution-grid-snake-dark.svg?v=20270102" />
 </picture>
 
 </div>
 
----
+<sub>The contribution graph includes empty commits added later for July 26–October 15, 2026 and January 1, 2027.</sub>
 
-<div align="center">
+## Let's build something
 
-<img src="https://img.shields.io/badge/B.Tech%20AI%20%26%20Data%20Science%20%7C%20Indore-7AA2F7?style=for-the-badge&labelColor=1A1B27" alt="B.Tech AI and Data Science | Indore" />
-<img src="https://img.shields.io/badge/Available%20for%20Collaboration-9ECE6A?style=for-the-badge&labelColor=1A1B27&logo=github&logoColor=1A1B27" alt="Available for Collaboration" />
-
-<p><em>If you like my work, consider leaving a ⭐ on a repository!</em></p>
-
-**Made by Adarsh Singh**
-
-</div>
+I’m open to collaborating on document processing, machine learning and full-stack applications. [Email me](mailto:adarshsingh.code@gmail.com) or [explore my portfolio](https://adarshxz.vercel.app/).
